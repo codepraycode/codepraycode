@@ -7,7 +7,7 @@ export const site = {
   intro:
     "I build AI products end to end: the model, and everything around it that makes it dependable, from the API and background workers to the web and mobile apps. I want to be able to take any idea and turn it into a working, intelligent product, on a phone, on the web, on a desktop or on a piece of hardware.",
   location: "Lagos, Nigeria",
-  availability: "Open to roles and collaborations",
+  availability: "Open to collaborations",
   email: "preciousbusiness10@gmail.com",
   links: [
     { label: "GitHub", href: "https://github.com/codepraycode" },
@@ -163,11 +163,11 @@ export const projects: Project[] = [
 
 export const experience = [
   {
-    role: "Full-Stack Developer",
-    org: "BCDEEs",
-    period: "2023 – Present",
+    role: "Software Engineer",
+    org: "BCDees",
+    period: "2025 – Present",
     summary:
-      "Built the backend: naira escrow and release, admin tools, and BullMQ workers for transactions, KYC and reconciliation. Integrated Paystack and Veriff.",
+      "Build and run the platform end to end: the API, the mobile app and the back office. Naira escrow and release, BullMQ workers for transactions, KYC and reconciliation, and the Paystack and Veriff integrations.",
   },
   {
     role: "ICT Coordinator & Technical Lead",

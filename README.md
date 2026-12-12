@@ -84,4 +84,4 @@ Digital systems for a 1,000+ member fellowship. As ICT coordinator I lead the fe
 
 ## Open to
 
-Engineering roles and collaborations on products that solve real problems, especially where AI does the hard part. [Email me](mailto:preciousbusiness10@gmail.com).
+Collaborations on products that solve real problems, especially where AI does the hard part. I work full-time as a software engineer at BCDees. [Email me](mailto:preciousbusiness10@gmail.com).
