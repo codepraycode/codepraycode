@@ -14,7 +14,7 @@ export const site = {
     { label: "LinkedIn", href: "https://www.linkedin.com/in/codepraycode/" },
     {
       label: "Résumé",
-      href: "https://docs.google.com/document/d/1QptSYKa2e3M7xk-DPDG-5qw2syPmh97HkA31vKJaDCA/edit?usp=sharing",
+      href: "https://docs.google.com/document/d/17W12xkbi5wKouaex0CU9lCT6iV4iQ0s1VThZk_BMP3c/edit?usp=sharing",
     },
   ],
 };
@@ -167,7 +167,14 @@ export const experience = [
     org: "BCDees",
     period: "2025 – Present",
     summary:
-      "Build and run the platform end to end: the API, the mobile app and the back office. Naira escrow and release, BullMQ workers for transactions, KYC and reconciliation, and the Paystack and Veriff integrations.",
+      "Build and run the platform end to end: the API, the mobile app and the back office. Naira escrow and release, BullMQ workers for transactions, KYC and reconciliation, the Paystack and Veriff integrations, and the staff dispute and audit tooling.",
+  },
+  {
+    role: "Software Engineer",
+    org: "Sivvar Technologies",
+    period: "Dec 2025 – Nov 2026",
+    summary:
+      "Built a white-label AI assistant platform (chat client, admin console and API), a chat and voice widget any site adds with one script tag, and the OTP delivery library behind the Veryvo communications platform.",
   },
   {
     role: "ICT Coordinator & Technical Lead",
@@ -185,7 +192,8 @@ export const experience = [
   },
 ];
 
-export const education = "B.Tech, Software Engineering · Federal University of Technology, Akure";
+export const education =
+  "B.Tech, Software Engineering · Federal University of Technology, Akure · Graduated 2026";
 
 export const principles = [
   "Find the root cause before fixing anything, and prove the fix works.",
