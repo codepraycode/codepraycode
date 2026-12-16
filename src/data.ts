@@ -177,13 +177,6 @@ export const experience = [
       "Built a white-label AI assistant platform (chat client, admin console and API), a chat and voice widget any site adds with one script tag, and the OTP delivery library behind the Veryvo communications platform.",
   },
   {
-    role: "ICT Coordinator & Technical Lead",
-    org: "RCF FUTA",
-    period: "2022 – Present",
-    summary:
-      "Lead a small team running the digital systems of a 1,000+ member fellowship: member management, yearbook, library and internal email.",
-  },
-  {
     role: "Full-Stack & AI Integration Engineer",
     org: "Picsort",
     period: "2024",

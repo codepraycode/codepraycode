@@ -60,12 +60,6 @@ Smart campus transport for FUTA. Real-time GPS tracking and NFC tap-to-pay acros
 
 AI Bible Q&A. Verse-grounded answers using Llama 3.3 on Workers AI, with conversation memory in KV.
 
-### [RCF FUTA ICT](https://ict.rcffuta.com)
-
-![Community](https://img.shields.io/badge/Community-9333ea?style=flat-square) ![Leadership](https://img.shields.io/badge/Leadership-475569?style=flat-square)
-
-Digital systems for a 1,000+ member fellowship. As ICT coordinator I lead the fellowship's apps: member management, yearbook, library and internal email.
-
 ## How I work
 
 - I find the root cause before I fix anything, and prove the fix with a test or a reproduction.
